@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+scikit-learn
+pymongo
+neo4j
+requests
